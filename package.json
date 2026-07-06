@@ -1,0 +1,14 @@
+{
+  "name": "aso-tool",
+  "version": "0.1.0",
+  "description": "Zero-budget ASO toolbox for Google Play: rank tracking, competitor tracking, keyword research. Designed to be operated by any LLM agent via CLI.",
+  "type": "module",
+  "bin": { "aso": "./src/cli.js" },
+  "scripts": {
+    "daily": "node src/cli.js rank track && node src/cli.js competitor snapshot && node src/cli.js competitor diff && node src/cli.js rank report",
+    "weekly": "node src/cli.js rank track --set weekly && node src/cli.js digest"
+  },
+  "dependencies": {
+    "google-play-scraper": "^10.1.3"
+  }
+}

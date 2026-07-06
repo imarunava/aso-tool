@@ -1,0 +1,13 @@
+{
+  "approvedBy": "owner",
+  "approvedOn": "2026-07-06",
+  "note": "Double weekly organic installs in 6 months",
+  "timeline": { "start": "2026-07-06", "target": "2027-01-06" },
+  "kpis": {
+    "installs": { "baseline": 1000, "target": 2000, "unit": "weekly organic installs" },
+    "keywordsTop10": { "baseline": 5, "target": 9, "unit": "daily-set keywords in top 10" },
+    "avgPosition": { "baseline": 4.4, "target": 3.0, "unit": "avg position (lower=better)", "inverted": true },
+    "rating": { "baseline": 4.72, "target": 4.75, "unit": "stars (US)" },
+    "cvr": { "baseline": 14, "target": 18, "unit": "% listing conversion" }
+  }
+}

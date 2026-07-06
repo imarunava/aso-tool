@@ -1,0 +1,48 @@
+{
+  "app": {
+    "appId": "org.isoron.uhabits",
+    "name": "Loop Habit Tracker (DEMO — replace with your app)"
+  },
+  "competitors": [
+    "com.habitnow",
+    "com.roehl.habitkit",
+    "com.habitrpg.android.habitica",
+    "com.oristats.habitbull",
+    "com.habitgenius.habit.tracker"
+  ],
+  "countries": ["us", "in", "gb"],
+  "lang": "en",
+  "keywords": {
+    "daily": [
+      "habit tracker",
+      "habit tracker free",
+      "daily habit tracker",
+      "habit",
+      "streak tracker",
+      "daily routine",
+      "routine planner",
+      "self improvement",
+      "productivity app",
+      "goal tracker"
+    ],
+    "weekly": [
+      "habit tracker widget",
+      "habit tracker app",
+      "build habits",
+      "break bad habits",
+      "morning routine",
+      "daily planner",
+      "todo list",
+      "habit building app",
+      "discipline app",
+      "consistency tracker"
+    ]
+  },
+  "seeds": ["habit", "routine", "streak", "goal", "self improvement"],
+  "searchDepth": 100,
+  "throttleMs": 800,
+  "alerts": {
+    "rankDrop": 5,
+    "ratingDrop": 0.1
+  }
+}

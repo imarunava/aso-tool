@@ -1,0 +1,67 @@
+{
+  "date": "2026-07-06",
+  "note": "Assign relevance 1-10 per keyword (will users who search this KEEP the app?), then priority = relevance^2 * volumeProxy / difficulty. Run: aso keywords prioritize",
+  "candidates": [
+    {
+      "keyword": "habit tracker",
+      "volumeProxy": 10,
+      "difficulty": 6,
+      "top10TitleMatches": 6,
+      "medianInstalls": 5000000,
+      "top3": [
+        "org.isoron.uhabits",
+        "com.habitgenius.habit.tracker",
+        "com.roehl.habitkit"
+      ],
+      "priorityIfRel5": 41.7,
+      "relevance": 10
+    },
+    {
+      "keyword": "habit tracker free",
+      "volumeProxy": 9,
+      "difficulty": 4,
+      "top10TitleMatches": 0,
+      "medianInstalls": 5000000,
+      "top3": [
+        "org.isoron.uhabits",
+        "com.roehl.habitkit",
+        "info.intrasoft.habitgoaltracker"
+      ],
+      "priorityIfRel5": 56.3,
+      "relevance": 7
+    }
+  ],
+  "prioritized": [
+    {
+      "keyword": "habit tracker",
+      "volumeProxy": 10,
+      "difficulty": 6,
+      "top10TitleMatches": 6,
+      "medianInstalls": 5000000,
+      "top3": [
+        "org.isoron.uhabits",
+        "com.habitgenius.habit.tracker",
+        "com.roehl.habitkit"
+      ],
+      "priorityIfRel5": 41.7,
+      "relevance": 10,
+      "priority": 166.7
+    },
+    {
+      "keyword": "habit tracker free",
+      "volumeProxy": 9,
+      "difficulty": 4,
+      "top10TitleMatches": 0,
+      "medianInstalls": 5000000,
+      "top3": [
+        "org.isoron.uhabits",
+        "com.roehl.habitkit",
+        "info.intrasoft.habitgoaltracker"
+      ],
+      "priorityIfRel5": 56.3,
+      "relevance": 7,
+      "priority": 110.3
+    }
+  ],
+  "prioritizedAt": "2026-07-06"
+}
